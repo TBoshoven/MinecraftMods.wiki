@@ -1,3 +1,5 @@
+This is a collection of my Minecraft mods.
+
 # Magic Mirror
 
 This mod introduces a mirror that reflects the player closest to it.
