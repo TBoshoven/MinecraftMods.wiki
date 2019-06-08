@@ -9,6 +9,9 @@ It is also magic.
 
 To use it, simply craft the two parts and place them on top of each other.
 
-Currently, the mirror only allows you to swap armor with it (very fancy armor storage!) after attaching an armor stand (right click to attach), but more will probably be added in the future.
+**Modifiers** (attach by right clicking):
+* **Armor stand**: Swap armor with it (fancy magic armor stand!)
+* **Skeleton skull**: Turn your reflection into a skeleton
+* More to come...
 
 ![screenshot](img/screenshot.png)
