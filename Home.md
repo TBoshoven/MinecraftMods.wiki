@@ -1,11 +1,36 @@
 This is a collection of my Minecraft mods.
 
+
+# Magic Doorknob
+
+This mod contains a doorknob that does not need a door.
+
+![recipe](img/magic-doorknob/recipe0.png)
+
+![recipe](img/magic-doorknob/recipe1.png)
+
+![recipe](img/magic-doorknob/recipe2.png)
+
+![recipe](img/magic-doorknob/recipe3.png)
+
+![recipe](img/magic-doorknob/recipe4.png)
+
+Craft a doorknob by placing a tool material around an ender pearl.
+Then right-click the doorknob on a wall to open up a door.
+Right-click the door to close the doorway again.
+
+Different tool materials have different properties.
+For example, a wooden doorknob will result in a very short doorway, while a diamond doorknob will be able to create a doorway through hard materials like obsidian.
+
+![screenshot](img/magic-doorknob/screenshot.png)
+
+
 # Magic Mirror
 
 This mod introduces a mirror that reflects the player closest to it.
 It is also magic.
 
-![screenshot](img/recipe.png)
+![recipe](img/magic-mirror/recipe.png)
 
 To use it, simply craft the two parts and place them on top of each other.
 
@@ -14,4 +39,4 @@ To use it, simply craft the two parts and place them on top of each other.
 * **Skeleton skull**: Turn your reflection into a skeleton
 * More to come...
 
-![screenshot](img/screenshot.png)
+![screenshot](img/magic-mirror/screenshot.png)
