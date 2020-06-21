@@ -35,8 +35,9 @@ It is also magic.
 To use it, simply craft the two parts and place them on top of each other.
 
 **Modifiers** (attach by right clicking):
-* **Armor stand**: Swap armor with it (fancy magic armor stand!)
-* **Skeleton skull**: Turn your reflection into a skeleton
+* **Armor stand** (1.12, 1.14, 1.15): Swap armor with it (fancy magic armor stand!)
+* **Banner** (1.14, 1.15): Change the background to a banner pattern, to make your mirror fit in with the rest of your base
+* **Skeleton skull** (1.12, 1.14, 1.15): Turn your reflection into a skeleton
 * More to come...
 
 ![screenshot](img/magic-mirror/screenshot.png)
