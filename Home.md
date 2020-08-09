@@ -5,15 +5,17 @@ This is a collection of my Minecraft mods.
 
 This mod contains a doorknob that does not need a door.
 
-![recipe](img/magic-doorknob/recipe0.png)
+![recipe](img/magic-doorknob/recipe-wood.png)
 
-![recipe](img/magic-doorknob/recipe1.png)
+![recipe](img/magic-doorknob/recipe-stone.png)
 
-![recipe](img/magic-doorknob/recipe2.png)
+![recipe](img/magic-doorknob/recipe-iron.png)
 
-![recipe](img/magic-doorknob/recipe3.png)
+![recipe](img/magic-doorknob/recipe-gold.png)
 
-![recipe](img/magic-doorknob/recipe4.png)
+![recipe](img/magic-doorknob/recipe-diamond.png)
+
+![recipe](img/magic-doorknob/recipe-netherite.png)
 
 Craft a doorknob by placing a tool material around an ender pearl.
 Then right-click the doorknob on a wall to open up a door.
