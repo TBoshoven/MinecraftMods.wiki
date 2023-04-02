@@ -1,7 +1,7 @@
 This is a collection of my Minecraft mods.
 
 
-# Magic Doorknob
+# Magic Doorknob ![CurseForge](https://cf.way2muchnoise.eu/364139.svg)
 
 This mod contains a doorknob that does not need a door.
 
@@ -27,7 +27,7 @@ For example, a wooden doorknob will result in a very short doorway, while a diam
 ![screenshot](img/magic-doorknob/screenshot.png)
 
 
-# Magic Mirror
+# Magic Mirror ![CurseForge](https://cf.way2muchnoise.eu/323750.svg)
 
 This mod introduces a mirror that reflects the player closest to it.
 It is also magic.
